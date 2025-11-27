@@ -1,0 +1,131 @@
+.reviews-page {
+    padding: 80px 40px 40px 260px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.reviews-page h2, .reviews-page h3 {
+    font-size: 2rem;
+    color: #E2E8F0;
+    margin-top: 0;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #4A5568;
+}
+
+.form-column {
+    position: sticky;
+    top: 80px;
+}
+
+.form-card {
+    background-color: #2D3748;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #4A5568;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #1A202C;
+    border: 1px solid #4A5568;
+    border-radius: 8px;
+    color: #E2E8F0;
+    font-size: 1em;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #3182CE;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.3);
+}
+
+.form-card label {
+    font-weight: bold;
+    color: #A0AEC0;
+}
+
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.review-card {
+    background-color: #2D3748;
+    border-radius: 12px;
+    border: 1px solid #4A5568;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.review-image {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.review-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+.review-header h5 {
+    font-size: 1.3rem;
+    color: #E2E8F0;
+    margin: 0;
+}
+
+.review-rating .stars {
+    font-size: 1.2rem;
+    color: #D69E2E;
+}
+.review-rating .stars-inactive {
+    color: #4A5568;
+}
+
+.review-meta {
+    font-size: 0.8em;
+    color: #718096;
+    margin-bottom: 15px;
+}
+
+.review-comment {
+    font-size: 1em;
+    color: #A0AEC0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.review-actions {
+    margin-top: auto;
+    align-self: flex-end;
+}
+
+.edit-form {
+    grid-column: 1 / -1;
+}
+.edit-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}

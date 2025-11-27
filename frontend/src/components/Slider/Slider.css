@@ -1,0 +1,50 @@
+.car-slider-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+   
+  }
+  
+  .car-slider-container .slick-slider {
+    text-align: center;
+  }
+  
+  .car-slider-container img {
+    max-width: 100%; 
+    max-height: 400px;
+    object-fit: contain;
+    margin: auto;
+    border-radius: 10px;
+  }
+  .car-slider {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .car-slider .slick-prev,
+.car-slider .slick-next {
+  display: block !important;
+  color: #000;
+  z-index: 10;
+}
+
+.car-slider .slick-prev::before,
+.car-slider .slick-next::before {
+  font-size: 24px;
+  color: #007bff;
+}
+
+.car-slider .slick-dots {
+  bottom: -20px;
+  text-align: center;
+}
+
+.car-slider .slick-dots li button:before {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.car-slider .slick-dots li.slick-active button:before {
+  color: #007bff;
+}

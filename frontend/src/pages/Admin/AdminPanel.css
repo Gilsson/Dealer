@@ -1,0 +1,150 @@
+.admin-page {
+    padding: 80px 40px 40px 260px;
+}
+.admin-page h1, .admin-page h2, .admin-page h3 {
+    color: #E2E8F0;
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #4A5568;
+}
+.admin-page h1 { font-size: 2.5rem; margin-bottom: 30px; }
+.admin-page h2 { font-size: 2rem; margin-bottom: 25px; }
+.admin-page h3 { font-size: 1.5rem; margin-bottom: 20px; }
+
+.admin-cars-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr; 
+    gap: 40px;
+    align-items: flex-start;
+}
+.create-car-form-card {
+    background-color: #2D3748;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #4A5568;
+    position: sticky;
+    top: 80px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    color: #A0AEC0;
+    margin-bottom: 8px;
+}
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #1A202C;
+    border: 1px solid #4A5568;
+    border-radius: 8px;
+    color: #E2E8F0;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+.car-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.car-item {
+    background-color: #2D3748;
+    border: 1px solid #4A5568;
+    border-radius: 12px;
+    padding: 15px;
+}
+.car-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.car-item p {
+    color: #A0AEC0;
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+.car-item-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+.image-list {
+    list-style: none;
+    padding: 0;
+    max-height: 250px;
+    overflow-y: auto;
+    background-color: #1A202C;
+    border-radius: 8px;
+    padding: 10px;
+}
+.image-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #4A5568;
+}
+.image-list li:last-child { border-bottom: none; }
+.image-list img { width: 60px; height: 40px; object-fit: cover; border-radius: 4px; }
+
+.admin-payments-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #A0AEC0;
+}
+.admin-payments-table th, .admin-payments-table td {
+    border-bottom: 1px solid #4A5568;
+    padding: 15px;
+    text-align: left;
+}
+.admin-payments-table thead {
+    background-color: #2D3748;
+    color: #E2E8F0;
+}
+.admin-payments-table tbody tr:hover {
+    background-color: #2D3748;
+}
+.payment-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.admin-modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(10, 10, 20, 0.7);
+    backdrop-filter: blur(5px);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 2000;
+}
+.admin-modal-content {
+    background: #2D3748;
+    border: 1px solid #4A5568;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #4A5568;
+}

@@ -1,0 +1,127 @@
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1A202C;
+    padding-left: 220px;
+    box-sizing: border-box;
+}
+
+.login-card {
+    background-color: #2D3748;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    color: #E2E8F0;
+}
+
+.login-card h1 {
+    margin-bottom: 25px;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+    color: #A0AEC0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #1A202C;
+    border: 1px solid #4A5568;
+    border-radius: 8px;
+    color: #E2E8F0;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #3182CE;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.3);
+}
+
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #3182CE 0%, #63B3ED 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(49, 130, 206, 0.4);
+}
+
+.divider {
+    margin: 30px 0;
+    text-align: center;
+    color: #718096;
+    text-transform: uppercase;
+    font-size: 0.8em;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background-color: #4A5568;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.social-login-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    border: 1px solid #4A5568;
+    background-color: transparent;
+    color: #E2E8F0;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.social-button:hover {
+    background-color: #4A5568;
+    border-color: #718096;
+}
+
+#loginDiv {
+    background-color: #4285F4;
+    color: white;
+    border: none;
+}
+#loginDiv:hover {
+    background-color: #357AE8;
+}

@@ -1,0 +1,208 @@
+.orders-page {
+    padding: 80px 40px 40px 260px;
+    box-sizing: border-box;
+}
+
+.orders-page h2 {
+    font-size: 2.5rem;
+    color: #E2E8F0;
+    margin-bottom: 30px;
+}
+
+.order-card {
+    background-color: #2D3748;
+    border: 1px solid #4A5568;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #4A5568;
+}
+
+.order-card-header h4 {
+    font-size: 1.5rem;
+    color: #E2E8F0;
+    margin: 0;
+}
+
+.order-card-header p {
+    font-size: 0.9rem;
+    color: #A0AEC0;
+    margin: 0;
+}
+
+.order-body {
+    display: flex;
+    gap: 30px;
+}
+
+.order-details,
+.payment-info {
+    flex: 1;
+}
+
+.payment-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.payment-info li {
+    padding: 8px 0;
+    border-bottom: 1px solid #4A5568;
+    display: flex;
+    justify-content: space-between;
+}
+
+.payment-info li:last-child {
+    border-bottom: none;
+}
+
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-completed {
+    background-color: #2F855A;
+    color: #C6F6D5;
+}
+
+.status-pending {
+    background-color: #B7791F;
+    color: #FEEBC8;
+}
+
+.status-partial {
+    background-color: #9B2C2C;
+    color: #FED7D7;
+}
+
+.status-failed {
+    background-color: #C53030;
+    color: #FFF;
+}
+
+.status-unknown {
+    background-color: #4A5568;
+    color: #A0AEC0;
+}
+
+
+.order-car-list {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 20px 0;
+    margin-top: 20px;
+    border-top: 1px solid #4A5568;
+}
+
+.order-car-list::-webkit-scrollbar {
+    height: 8px;
+}
+
+.order-car-list::-webkit-scrollbar-track {
+    background: #1A202C;
+}
+
+.order-car-list::-webkit-scrollbar-thumb {
+    background: #4A5568;
+    border-radius: 4px;
+}
+
+.order-car-list::-webkit-scrollbar-thumb:hover {
+    background: #718096;
+}
+
+
+.order-car-card {
+    flex: 0 0 180px;
+    background-color: #1A202C;
+    border: 1px solid #4A5568;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    color: #A0AEC0;
+}
+
+.order-car-card h5 {
+    font-size: 1em;
+    color: #E2E8F0;
+    margin: 10px 0;
+}
+
+.order-car-image {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+.payment-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 20, 0.7);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.payment-modal-content {
+    background: #2D3748;
+    border: 1px solid #4A5568;
+    padding: 30px 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.payment-modal-content h3 {
+    font-size: 1.8rem;
+    color: #E2E8F0;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.payment-modal-content p {
+    color: #A0AEC0;
+    margin-bottom: 25px;
+}
+
+.payment-input {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #1A202C;
+    border: 1px solid #4A5568;
+    border-radius: 8px;
+    color: #E2E8F0;
+    font-size: 1em;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}

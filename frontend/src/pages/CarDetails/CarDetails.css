@@ -1,0 +1,137 @@
+
+.car-details-page {
+    padding: 80px 40px 40px 260px; 
+    max-width: 1400px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #A0AEC0;
+    text-decoration: none;
+    font-size: 1em;
+    margin-bottom: 25px;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #3182CE;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 3fr 2fr; 
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.slider-column {
+    background-color: #2D3748;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #4A5568;
+}
+
+.info-column {
+    display: flex;
+    flex-direction: column;
+    height: 100%; 
+}
+
+.car-title {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #E2E8F0;
+    margin: 0 0 10px 0;
+}
+
+.stock-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.stock-badge.in-stock {
+    background-color: #2F855A;
+    color: #C6F6D5;
+}
+
+.stock-badge.out-of-stock {
+    background-color: #C53030;
+    color: #FED7D7;
+}
+
+.car-price {
+    font-size: 2rem;
+    font-weight: 300;
+    color: #E2E8F0;
+    margin-bottom: 25px;
+}
+.car-price .original-price {
+    text-decoration: line-through;
+    color: #A0AEC0;
+    margin-right: 15px;
+    font-size: 1.5rem;
+}
+.car-price .discounted-price {
+    color: #48BB78; 
+    font-weight: 500;
+}
+
+.spec-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px 0;
+    border-top: 1px solid #4A5568;
+    border-bottom: 1px solid #4A5568;
+}
+
+.spec-item strong {
+    display: block;
+    color: #A0AEC0;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+
+.spec-item span {
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.action-buttons {
+    margin-top: auto;
+    padding-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+@media (max-width: 2048px) {
+    .car-details-page {
+        padding-left: 40px;
+    }
+    .details-grid {
+        grid-template-columns: 1fr; 
+    }
+    .car-title {
+        font-size: 1.2rem;
+    }
+}
+.slider-column,
+.slider-column > div {
+    width: 100%;
+    height: 100%;
+}
+.slider-column img {
+    width: 100%;       
+    height: auto;      
+    max-height: 600px; 
+    object-fit: cover; 
+    border-radius: 12px;
+}
